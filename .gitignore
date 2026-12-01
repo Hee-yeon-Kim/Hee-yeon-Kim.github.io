@@ -3,3 +3,7 @@ __pycache__/
 .DS_Store
 .site-preview/
 *.log
+/Update-Website.cmd
+/scripts/build_style_previews.py
+*.local.md
+/.local/

@@ -8,7 +8,7 @@
   "linkedin": "https://www.linkedin.com/in/hee-yeon-kim",
   "google_scholar": "https://scholar.google.com/citations?user=HL4Mf5QAAAAJ&hl=ko",
   "research_interests": "My research in human-computer interaction explores spatial and multimodal interfaces across physical and virtual environments. My recent work has focused on touch interactions between people and embodied agents in virtual and mixed reality. Building on this work, I am particularly interested in designing the communicative behavior of embodied AI agents to suit their social roles and interaction contexts.",
-  "profile": "Heeyeon Kim, HCI researcher and AI Agent Engineer at KT (Korea Telecom). Research on spatial and multimodal interfaces and human-agent interaction.",
+  "profile": "Heeyeon Kim, HCI researcher and AI Agent Engineer at the R&D Center of KT (Korea Telecom). Research on spatial and multimodal interfaces and human-agent interaction.",
   "education": [
     {
       "degree": "M.S. in Convergence IT Engineering",
@@ -32,7 +32,8 @@
     {
       "role": "AI Agent Engineer",
       "institution": "KT",
-      "institution_full": "KT (Korea Telecom)",
+      "institution_full": "KT (Korea Telecom), R&D Center",
+      "institution_prose": "the R&D Center of KT (Korea Telecom)",
       "dates": "2025 - Present",
       "bullets": [
         "Evaluate emerging AI technologies and develop AI agent proof-of-concept systems.",
@@ -42,6 +43,7 @@
     {
       "role": "Research Intern (part-time)",
       "institution": "AXIS Lab, Korea University",
+      "advisor": "Chaeyong Park",
       "dates": "2026 - Present",
       "bullets": [
         "Conducted mixed-reality studies of agent-initiated social touch. Advised by Chaeyong Park."
@@ -50,28 +52,10 @@
     {
       "role": "Graduate Researcher (M.S.)",
       "institution": "POSTECH Interaction Lab",
+      "advisor": "Seungmoon Choi",
       "dates": "Sep 2022 - Aug 2024",
       "bullets": [
         "Designed and evaluated multimodal haptic feedback for social touch in VR and studied human recognition of spatial vibrotactile patterns."
-      ]
-    }
-  ],
-  "research": [
-    {
-      "title": "Agent-initiated social touch in mixed reality",
-      "meta": "First author | Manuscript under review at ACM CHI 2027",
-      "bullets": [
-        "Developed and evaluated intent-mapped social touch for task-oriented Assistant and socially oriented Friend agents.",
-        "Combined a formative survey (N = 80), design workshop (N = 20), perceptual validation (N = 16), and two separate MR studies (N = 16 each).",
-        "Implemented the study environment with Unity, Meta Quest 3 body tracking, and wearable vibrotactile feedback; examined intent communication and context-dependent appropriateness."
-      ]
-    },
-    {
-      "title": "Social intent through multimodal haptics in VR",
-      "meta": "First author | IEEE ISMAR 2024",
-      "bullets": [
-        "Examined how force, thermal, and texture feedback represent the intent of a user touching a virtual agent.",
-        "Evaluated active haptics, a physical proxy, and their combination through two user studies on social expression and virtual social experience."
       ]
     }
   ],
@@ -110,7 +94,7 @@
       "venue": "Acta Materialia, article 122985, 2026. In press.",
       "online_date": "2026-11-25",
       "doi": "10.1016/j.actamat.2026.122985",
-      "note": "Advised on machine-learning methods for alloy design.",
+      "note": "Contributed to applying machine learning to alloy design.",
       "category": "collaboration",
       "cv_id": "J1"
     },
@@ -170,7 +154,6 @@
       "detail": "IITP, Korea. USD 20,000 over three years."
     }
   ],
-  "methods": "XR prototyping with Unity; wearable haptic integration; interaction design; perceptual and controlled user studies; surveys and design workshops; quantitative and qualitative analysis.",
   "phone": "+82 10 7300 7347",
   "phone_uri": "+821073007347",
   "cv_presentations": [
@@ -206,6 +189,5 @@
       "note": "",
       "url": ""
     }
-  ],
-  "technical_skills": "Unity (C#), Python, Android development (Java), and SQL; wearable haptic integration; quantitative and qualitative user research."
+  ]
 }

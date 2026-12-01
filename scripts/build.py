@@ -87,6 +87,17 @@ def site_header(projects_page=False):
 
 def head(title, description, path='', image='portrait.jpg', structured=None):
     url = profile['website'] + path
+    image_url = profile['website'] + 'assets/media/' + image
+    share_card = image == 'social-preview.png'
+    if share_card:
+        image_url += '?v=' + asset_version('assets/media/' + image)
+    image_metadata = (
+        '<meta property="og:image:type" content="image/png">\n'
+        '  <meta property="og:image:width" content="1200">\n'
+        '  <meta property="og:image:height" content="630">\n'
+        '  <meta property="og:image:alt" content="Heeyeon Kim, HCI researcher — website title and profile photograph.">'
+        if share_card else ''
+    )
     data = ''
     if structured:
         safe_json = json.dumps(structured, ensure_ascii=False).replace('</', '<\\/')
@@ -103,10 +114,13 @@ def head(title, description, path='', image='portrait.jpg', structured=None):
   <meta property="og:title" content="{e(title)}">
   <meta property="og:description" content="{e(description)}">
   <meta property="og:url" content="{e(url)}">
-  <meta property="og:image" content="{e(profile['website'])}assets/media/{e(image)}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:site_name" content="{e(profile['name'])}">
+  <meta property="og:image" content="{e(image_url)}">
+  {image_metadata}
+  <meta name="twitter:card" content="{'summary_large_image' if share_card else 'summary'}">
   <meta name="twitter:title" content="{e(title)}">
   <meta name="twitter:description" content="{e(description)}">
+  <meta name="twitter:image" content="{e(image_url)}">
   <link rel="icon" href="assets/favicon-burgundy.svg?v={asset_version('assets/favicon-burgundy.svg')}" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/site.css?v={asset_version('assets/css/site.css')}">
   {data}
@@ -339,7 +353,7 @@ def selected_page(projects_page=False):
         page_head = head('Other Projects — Heeyeon Kim', 'Earlier projects in XR, embodied interaction, and biofeedback by Heeyeon Kim, with video demonstrations and project details.', 'projects.html', 'project-public-speaking.webp')
     else:
         person['image'] = profile['website'] + 'assets/media/portrait-face.jpg'
-        page_head = head('Heeyeon Kim — HCI Researcher', profile['profile'], image='portrait-face.jpg', structured=person)
+        page_head = head('Heeyeon Kim — HCI Researcher', profile['profile'], image='social-preview.png', structured=person)
     page_head = page_head.replace(
         f'assets/css/site.css?v={asset_version("assets/css/site.css")}',
         f'assets/css/editorial.css?v={asset_version("assets/css/editorial.css")}'

@@ -1,4 +1,4 @@
-"""Selected Editorial Research layout with an aligned publication index."""
+"""Render the research website and project pages."""
 from html import escape
 
 
@@ -40,7 +40,7 @@ def render_page(profile, site, archive, page_head, projects_page=False, project_
 
     def about():
         current = profile['experience'][0]
-        company = current.get('institution_full', current['institution'])
+        company = current.get('institution_prose', current.get('institution_full', current['institution']))
         employment = f"Alongside my research, I work as an {current['role']} at {company}."
         intro = e(site['intro']).replace('spatial and multimodal interfaces', '<strong>spatial and multimodal interfaces</strong>')
         focus = e(site['research_focus']).replace('embodied AI agents', '<strong>embodied AI agents</strong>')
@@ -105,10 +105,19 @@ def render_page(profile, site, archive, page_head, projects_page=False, project_
 </section>'''
 
     def experience():
-        rows = ''.join(f'''<article class="experience-row">
+        rows = []
+        for item in profile['experience']:
+            role = item['role']
+            description = ' '.join(item['bullets'])
+            if item.get('advisor'):
+                role += ' | Advisor: ' + item['advisor']
+                # Preserve shared CV wording while moving the website's advisor into metadata.
+                description = description.removesuffix(' Advised by ' + item['advisor'] + '.')
+            rows.append(f'''<article class="experience-row">
   <p class="dates">{e(item['dates'])}</p>
-  <div><h3>{e(item.get('institution_full', item['institution']))}</h3><p class="role">{e(item['role'])}</p><p class="description">{e(' '.join(item['bullets']))}</p></div>
-</article>''' for item in profile['experience'])
+  <div><h3>{e(item.get('institution_full', item['institution']))}</h3><p class="role">{e(role)}</p><p class="description">{e(description)}</p></div>
+</article>''')
+        rows = ''.join(rows)
         return f'''<section class="indexed-section experience shell" id="experience" aria-labelledby="experience-title">
   <div class="section-label"><h2 id="experience-title">Experience</h2></div>
   <div class="section-content">{rows}<p class="cv-note">Education, internships, awards, and scholarships: <a href="Heeyeon_Kim_CV.pdf" target="_blank" rel="noopener noreferrer">CV <span class="file-type">PDF</span></a></p><p class="projects-note" id="project">Earlier projects: <a href="projects.html">Other Projects</a>.</p></div>

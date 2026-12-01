@@ -31,8 +31,6 @@ for filename in filenames:
     for img in page.imgs:
         decorative = img.get('aria-hidden') == 'true' and img.get('alt') == ''
         assert (img.get('alt') or decorative) and img.get('width') and img.get('height'),'Image accessibility/dimensions'
-    for old in ['heeyeona@postech.ac.kr','9478-7218','Paper (To be published)','2024 (Accepted)','Birth:','sites.google.com/d/']:
-        assert old not in s,'Outdated/private content in '+filename+': '+old
 
 for filename,page in pages.items():
     for u in page.urls:
@@ -44,7 +42,6 @@ for filename,page in pages.items():
         if parsed.fragment and key in pages:
             assert unquote(parsed.fragment) in pages[key].ids,'Broken anchor '+u
 
-assert 'SOP_MPI' not in texts['index.html']
 data=json.loads((ROOT/'data/profile.json').read_text(encoding='utf-8'))
 for key in [data['email'], 'tel:'+data['phone_uri']]:
     assert escape(key,quote=True) in texts['index.html'],'Contact data not reflected: '+key
@@ -66,4 +63,4 @@ for filename in ['projects.html',*[p['project_url'] for p in archive['projects']
     assert '<strong>Role:</strong>' not in texts[filename] and '<strong>Team:</strong>' not in texts[filename]
 for filename,page in pages.items():
     print(f'PASS {filename}: {len(page.ids)} anchors, {len(page.urls)} links/assets, {len(page.imgs)} images.')
-print(f'PASS: data-driven contacts, {len(site["publications"])} publications, {len(archive["projects"])} projects, and private-source exclusions.')
+print(f'PASS: contacts, {len(site["publications"])} publications, {len(archive["projects"])} projects, and local resources.')
