@@ -1,0 +1,211 @@
+{
+  "updated": "2026-12-01",
+  "name": "Heeyeon Kim",
+  "headline": "HCI Researcher",
+  "education_heading": "Pohang University of Science and Technology (POSTECH)",
+  "email": "heeyeona1@gmail.com",
+  "website": "https://hee-yeon-kim.github.io/",
+  "linkedin": "https://www.linkedin.com/in/hee-yeon-kim",
+  "google_scholar": "https://scholar.google.com/citations?user=HL4Mf5QAAAAJ&hl=ko",
+  "research_interests": "My research in human-computer interaction explores spatial and multimodal interfaces across physical and virtual environments. My recent work has focused on touch interactions between people and embodied agents in virtual and mixed reality. Building on this work, I am particularly interested in designing the communicative behavior of embodied AI agents to suit their social roles and interaction contexts.",
+  "profile": "Heeyeon Kim, HCI researcher and AI Agent Engineer at KT (Korea Telecom). Research on spatial and multimodal interfaces and human-agent interaction.",
+  "education": [
+    {
+      "degree": "M.S. in Convergence IT Engineering",
+      "institution": "POSTECH",
+      "dates": "Sep 2022 - Aug 2024",
+      "details": [
+        "Advisor: Seungmoon Choi | GPA: 4.3/4.3",
+        "Thesis: Expressing the Social Intent of Touch Initiator in Virtual Reality Using Multimodal Haptics"
+      ]
+    },
+    {
+      "degree": "B.S. in Convergence IT Engineering",
+      "institution": "POSTECH",
+      "dates": "Feb 2018 - Aug 2022",
+      "details": [
+        "GPA: 3.81/4.3 (Major: 3.96) | Magna cum laude"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI Agent Engineer",
+      "institution": "KT",
+      "institution_full": "KT (Korea Telecom)",
+      "dates": "2025 - Present",
+      "bullets": [
+        "Evaluate emerging AI technologies and develop AI agent proof-of-concept systems.",
+        "Contribute to the commercialization of a personal AI agent platform by implementing human-in-the-loop mechanisms for action authorization."
+      ]
+    },
+    {
+      "role": "Research Intern (part-time)",
+      "institution": "AXIS Lab, Korea University",
+      "dates": "2026 - Present",
+      "bullets": [
+        "Conducted mixed-reality studies of agent-initiated social touch. Advised by Chaeyong Park."
+      ]
+    },
+    {
+      "role": "Graduate Researcher (M.S.)",
+      "institution": "POSTECH Interaction Lab",
+      "dates": "Sep 2022 - Aug 2024",
+      "bullets": [
+        "Designed and evaluated multimodal haptic feedback for social touch in VR and studied human recognition of spatial vibrotactile patterns."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "Agent-initiated social touch in mixed reality",
+      "meta": "First author | Manuscript under review at ACM CHI 2027",
+      "bullets": [
+        "Developed and evaluated intent-mapped social touch for task-oriented Assistant and socially oriented Friend agents.",
+        "Combined a formative survey (N = 80), design workshop (N = 20), perceptual validation (N = 16), and two separate MR studies (N = 16 each).",
+        "Implemented the study environment with Unity, Meta Quest 3 body tracking, and wearable vibrotactile feedback; examined intent communication and context-dependent appropriateness."
+      ]
+    },
+    {
+      "title": "Social intent through multimodal haptics in VR",
+      "meta": "First author | IEEE ISMAR 2024",
+      "bullets": [
+        "Examined how force, thermal, and texture feedback represent the intent of a user touching a virtual agent.",
+        "Evaluated active haptics, a physical proxy, and their combination through two user studies on social expression and virtual social experience."
+      ]
+    }
+  ],
+  "additional_experience": [
+    {
+      "role": "Research Intern",
+      "institution": "KAIST Lifelike Avatar & Agent Lab",
+      "dates": "Aug - Nov 2021",
+      "description": "Researched real-time hand-gesture retargeting to support remote collaboration in virtual environments. Advised by Sung-Hee Lee."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "institution": "Samsung Electronics Mobile Division",
+      "dates": "Jan - Feb 2021",
+      "description": "Developed a mobile messaging interface and contributed to an AR app for creating location-based content."
+    },
+    {
+      "role": "Research Intern",
+      "institution": "POSTECH Innovative Medical Solution Lab",
+      "dates": "Jun 2020 - Jan 2021",
+      "description": "Developed an application combining ECG-based biofeedback with AR therapy for stress management. Advised by Sung-Min Park."
+    }
+  ],
+  "manuscript": {
+    "section_title": "Manuscript under review",
+    "title": "When Embodied AI Agents Touch You: Designing Intent-Mapped Social Touch in Mixed Reality",
+    "authors": "Heeyeon Kim and Chaeyong Park",
+    "status": "Under review at ACM CHI 2027",
+    "video_url": "https://drive.google.com/file/d/13jRyQDuA7wGNqB8Z78MW5SjodUsGEWuB/view",
+    "cv_id": "M1"
+  },
+  "publications": [
+    {
+      "authors": "Jae Heung Lee, Heeyeon Kim, and Hyoung Seop Kim",
+      "title": "Interpretable machine learning-guided metastability engineering of FeCoCrNiMo alloys enabled by combinatorial additive manufacturing",
+      "venue": "Acta Materialia, article 122985, 2026. In press.",
+      "online_date": "2026-11-25",
+      "doi": "10.1016/j.actamat.2026.122985",
+      "note": "Advised on machine-learning methods for alloy design.",
+      "category": "collaboration",
+      "cv_id": "J1"
+    },
+    {
+      "authors": "Heeyeon Kim and Seungmoon Choi",
+      "title": "Expressing the Social Intent of Touch Initiator in Virtual Reality Using Multimodal Haptics",
+      "venue": "IEEE International Symposium on Mixed and Augmented Reality (ISMAR), pp. 416-425, 2024.",
+      "doi": "10.1109/ISMAR62088.2024.00056",
+      "note": "",
+      "cv_id": "C4"
+    },
+    {
+      "authors": "Junwoo Kim*, Heeyeon Kim*, Chaeyong Park, and Seungmoon Choi",
+      "title": "Human Recognition Performance of Simple Spatial Vibrotactile Patterns on the Torso",
+      "venue": "IEEE World Haptics Conference (WHC), pp. 20-27, 2023.",
+      "doi": "10.1109/WHC56415.2023.10224430",
+      "note": "* Equal contribution.",
+      "note_inline": true,
+      "cv_id": "C3"
+    },
+    {
+      "authors": "Junwoo Kim, Heeyeon Kim, Chaeyong Park, and Seungmoon Choi",
+      "title": "Spatial Masking Effect Based on the Intensity of Vibrotactile Stimuli Using a Haptic Suit",
+      "venue": "HCI Korea, pp. 348-353, 2023.",
+      "doi": "",
+      "note": "",
+      "cv_id": "C2"
+    },
+    {
+      "authors": "Heeyeon Kim, Sarang Kim, and Seungmoon Choi",
+      "title": "Walk With Me: Augmented Reality Pet to Increase Physical Activity",
+      "venue": "HCI Korea, pp. 773-776, 2022.",
+      "doi": "",
+      "note": "",
+      "cv_id": "C1"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2024",
+      "title": "Best Poster Presentation Award",
+      "detail": "Applications and Future Directions of Affective Technologies Workshop, IEEE ICRA. [W1]"
+    },
+    {
+      "year": "2021",
+      "title": "Best Creative Engineering Design Award",
+      "detail": "POSTECH School of Creative IT Engineering."
+    },
+    {
+      "year": "2021",
+      "title": "Excellence Award, AR/VR Content Idea Contest",
+      "detail": "AR-based POSTECH Campus Guide and Management Platform. POSTECH Innovation Center for Education."
+    },
+    {
+      "year": "2018-2020",
+      "title": "ICT Creative Consilience Program Scholarship",
+      "detail": "IITP, Korea. USD 20,000 over three years."
+    }
+  ],
+  "methods": "XR prototyping with Unity; wearable haptic integration; interaction design; perceptual and controlled user studies; surveys and design workshops; quantitative and qualitative analysis.",
+  "phone": "+82 10 7300 7347",
+  "phone_uri": "+821073007347",
+  "cv_presentations": [
+    {
+      "cv_id": "W1",
+      "title": "Multimodal Haptic Feedback for Effectively Expressing the Social Intent of Touch Gestures in VR",
+      "authors": "Heeyeon Kim and Seungmoon Choi.",
+      "venue": "Applications and Future Directions of Affective Technologies Workshop, IEEE ICRA, 2024.",
+      "note": "Best Poster Presentation Award",
+      "url": ""
+    },
+    {
+      "cv_id": "D3",
+      "title": "Comfort-Inducing Haptic Rendering for Relaxation in Virtual Reality",
+      "authors": "Heeyeon Kim, Jaehyeok Ahn, Heeji Sohn, Jiwan Lee, and Seungmoon Choi.",
+      "venue": "HCI Korea (Creative Award program, demo), pp. 1195-1197, 2024.",
+      "note": "",
+      "url": "https://youtu.be/aJrs-OLW9mA"
+    },
+    {
+      "cv_id": "D2",
+      "title": "VR Pet Therapy with a Multimodal Interface",
+      "authors": "Heeyeon Kim and Seungmoon Choi.",
+      "venue": "Korea Haptics Conference, demo, 2023.",
+      "note": "",
+      "url": ""
+    },
+    {
+      "cv_id": "D1",
+      "title": "Wearable Haptic Device for Tactile-based Cue Delivery",
+      "authors": "Jeongwoo Kim, Jungeun Lee, Chaeyong Park, Heeyeon Kim, and Seungmoon Choi.",
+      "venue": "Korea Haptics Conference, demo, 2023.",
+      "note": "",
+      "url": ""
+    }
+  ],
+  "technical_skills": "Unity (C#), Python, Android development (Java), and SQL; wearable haptic integration; quantitative and qualitative user research."
+}

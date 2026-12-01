@@ -1,0 +1,229 @@
+/* Local design studies. The current website does not load these styles. */
+body[class^="design-"] { padding-bottom: 58px; }
+.preview-toolbar {
+  position: fixed; z-index: 50; bottom: 0; left: 0; right: 0;
+  min-height: 48px; display: flex; align-items: center; justify-content: center;
+  gap: 25px; padding: 8px 20px; background: #ffffff; color: #41474b;
+  border-top: 1px solid #dfe3e6; font: 12px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+.preview-toolbar strong { font-weight: 600; }
+.preview-toolbar .preview-links { display: flex; gap: 5px; }
+.preview-toolbar a { color: #41474b; }
+.preview-links a { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 4px; text-decoration: none; }
+.preview-links a[aria-current="true"] { background: #253a34; color: #fff; }
+.preview-toolbar .compare-link { text-underline-offset: 3px; }
+
+/* A — Clean Academic: compact white canvas, portrait at left, blue links. */
+.design-a {
+  --ink: #202a35; --muted: #68717e; --accent: #315fa3; --rule: #e6eaf0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+.design-a .shell { width: min(900px, calc(100% - 64px)); }
+.design-a h1 { font-size: 38px; letter-spacing: -1.4px; font-weight: 650; }
+.design-a .nav-shell { min-height: 68px; }
+.design-a .about { padding-block: 45px 32px; }
+.design-a .profile-overview { grid-template-columns: 156px minmax(0, 1fr); gap: 35px; }
+.design-a .profile-copy { order: 2; }
+.design-a .portrait { order: 1; width: 156px; height: 156px; margin-top: 7px; }
+.design-a .profile-copy > p:not(.role):not(.education-note) { font-size: 15px; line-height: 1.75; }
+.design-a .profile-copy .education-note { font-size: 13px; }
+.design-a .interests { font-size: 13.5px; margin-top: 23px; }
+.design-a .profile-contact { font-size: 13px; margin-top: 20px; gap: 6px 23px; }
+.design-a .section { padding-top: 30px; }
+.design-a .section > h2 { font-size: 23px; margin-bottom: 23px; }
+.design-a .publication, .design-a .experience-row { grid-template-columns: 185px minmax(0, 1fr); gap: 26px; }
+.design-a .publication-list { gap: 0; }
+.design-a .publication { padding-block: 23px; border-bottom: 1px solid #eff1f4; }
+.design-a .publication:first-child { padding-top: 0; }
+.design-a .publication:last-child { border-bottom: 0; padding-bottom: 0; }
+.design-a .publication h3 { font-size: 17px; }
+.design-a .publication-image { width: 185px; border-radius: 3px; }
+.design-a .paper-description { font-size: 13.5px; }
+.design-a .venue, .design-a .authors { font-size: 12.5px; }
+.design-a .paper-links a { text-decoration: none; border-bottom: 1px solid #b7c8e2; }
+.design-a .paper-links a:hover { border-color: var(--accent); }
+.design-a .project-video { border-radius: 3px; }
+.design-a .project-row { grid-template-columns: 230px minmax(0, 1fr); }
+
+/* B — Modern Sidebar: a persistent identity column and an open reading column. */
+.design-b {
+  --ink: #253134; --muted: #687579; --accent: #356a66; --rule: #e3e8e8;
+  --paper: #fafcfc; background: var(--paper);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+.sidebar-layout { width: min(1120px, calc(100% - 88px)); margin-inline: auto; display: grid; grid-template-columns: 225px minmax(0, 1fr); gap: 76px; padding-top: 64px; }
+.identity { position: sticky; top: 40px; align-self: start; padding-bottom: 30px; }
+.identity .portrait { position: static; width: 132px; height: 132px; border-radius: 18px; margin: 0 0 23px; }
+.identity h1, .identity .identity-name { font-size: 29px; font-weight: 650; line-height: 1.2; letter-spacing: -.8px; color: var(--ink); }
+.identity .identity-name a { color: inherit; text-decoration: none; }
+.identity .role { color: var(--muted); font-size: 14px; margin-top: 7px; }
+.identity nav { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin-top: 26px; }
+.identity nav a { padding: 4px 0; font-size: 14px; }
+.identity nav a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+.identity .profile-contact { display: grid; gap: 6px; font-size: 12.5px; margin-top: 31px; }
+.identity .profile-contact a { width: fit-content; text-decoration: none; }
+.identity .profile-contact a:hover { text-decoration: underline; }
+.sidebar-content { min-width: 0; }
+.design-b .about { padding: 0 0 32px; }
+.design-b .about > h2 { margin-bottom: 21px; font-size: 24px; }
+.design-b .about > p { font-size: 15px; line-height: 1.8; }
+.design-b .about > p + p { margin-top: 13px; }
+.design-b .about .education-note { color: var(--muted); font-size: 13px; }
+.design-b .interests { margin-top: 23px; font-size: 13.5px; }
+.design-b .interests dl { gap: 13px; }
+.design-b .interests dt { display: block; margin-bottom: 3px; }
+.design-b .interests dt::after { content: ""; }
+.design-b .section > h2 { font-size: 24px; }
+.design-b .publication { grid-template-columns: 154px minmax(0, 1fr); gap: 24px; }
+.design-b .publication-image { width: 154px; border-radius: 7px; }
+.design-b .publication h3 { font-size: 16.5px; }
+.design-b .venue { font-size: 12px; }
+.design-b .authors { font-size: 12.5px; }
+.design-b .paper-description { font-size: 13px; }
+.design-b .paper-links { font-size: 12.5px; }
+.design-b .publication-year { font-size: 14px; font-variant-numeric: tabular-nums; }
+.design-b .demos > h3 { font-size: 17px; }
+.design-b .experience-row { display: block; }
+.design-b .experience-date { margin-bottom: 5px; }
+.design-b .experience-row h3 { font-size: 15px; }
+.design-b .experience-row div > p { font-size: 13px; }
+.design-b .cv-note, .design-b .projects-note { font-size: 13px; }
+.design-b .site-footer { width: 100%; font-size: 11px; }
+.design-b .projects-intro { padding-top: 0; }
+.design-b .projects-intro h1 { font-size: 29px; }
+.design-b .project-row { grid-template-columns: 185px minmax(0, 1fr); gap: 23px; }
+.design-b .project-body h2 { font-size: 17px; }
+.design-b .project-body > p:not(.project-context) { font-size: 13px; }
+.design-b .project-context { font-size: 12px; }
+
+/* C — Quiet Editorial: warm paper, restrained serif headings, open columns. */
+.design-c {
+  --ink: #2d332c; --muted: #70736a; --accent: #566447; --rule: #dce0d5;
+  --paper: #f7f7f1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background: var(--paper);
+}
+.design-c .shell { width: min(1040px, calc(100% - 80px)); }
+.design-c .nav-shell { min-height: 76px; }
+.design-c .wordmark { font-family: Georgia, "Times New Roman", serif; font-size: 21px; font-weight: 400; letter-spacing: -.4px; }
+.design-c nav a { font-size: 13px; }
+.design-c .about { padding-block: 54px 35px; }
+.design-c h1 { font: 400 59px/1.1 Georgia, "Times New Roman", serif; letter-spacing: -2.1px; }
+.design-c .profile-overview { grid-template-columns: minmax(0, 1fr) 204px; gap: 80px; }
+.design-c .portrait { width: 204px; height: 204px; border-radius: 8px; background: #efefe7; padding: 9px; margin-top: 7px; }
+.design-c .profile-copy .role { font-size: 13px; margin-top: 10px; margin-bottom: 21px; }
+.design-c .profile-copy > p:not(.role):not(.education-note) { font-size: 15px; line-height: 1.8; }
+.design-c .profile-copy .education-note { font-size: 12.5px; }
+.design-c .interests { margin-top: 30px; }
+.design-c .interests > p { font-size: 12px; margin-bottom: 12px; }
+.design-c .interests dl { grid-template-columns: 1fr 1fr; gap: 42px; }
+.design-c .interests dt { display: block; font-size: 14px; font-weight: 550; margin-bottom: 7px; }
+.design-c .interests dt::after { content: ""; }
+.design-c .interests dd { font-size: 13px; line-height: 1.7; }
+.design-c .profile-contact { font-size: 12.5px; margin-top: 26px; }
+.design-c .section { padding-block: 36px 42px; }
+.design-c .section > h2 { font: 400 33px/1.3 Georgia, "Times New Roman", serif; letter-spacing: -.7px; margin-bottom: 29px; }
+.design-c .publication-list { grid-template-columns: 1fr 1fr; column-gap: 40px; row-gap: 35px; }
+.design-c .publication { display: flex; flex-direction: column; gap: 17px; padding-bottom: 27px; border-bottom: 1px solid var(--rule); }
+.design-c .publication-media { width: 100%; height: 163px; padding: 0; display: flex; align-items: center; justify-content: flex-start; }
+.design-c .publication-image { width: 100%; height: 163px; object-fit: contain; object-position: left center; border-radius: 2px; }
+.design-c .publication-year { font: 400 72px/1 Georgia, "Times New Roman", serif; color: #707764; letter-spacing: -4px; }
+.design-c .publication h3 { font-size: 18px; font-weight: 550; line-height: 1.45; }
+.design-c .venue { font-size: 12px; font-weight: 600; }
+.design-c .authors { font-size: 12.5px; }
+.design-c .paper-description { font-size: 13px; }
+.design-c .paper-links { font-size: 12.5px; margin-top: 10px; }
+.design-c .demos { margin-top: 35px; }
+.design-c .demos > h3 { font: 400 23px/1.4 Georgia, "Times New Roman", serif; }
+.design-c .demo-list { grid-template-columns: 1fr 1fr; gap: 27px 40px; }
+.design-c .demo-list h4 { font-size: 14px; }
+.design-c .demo-list .authors, .design-c .demo-venue { font-size: 12px; }
+.design-c .experience-row { grid-template-columns: 190px minmax(0, 1fr); }
+.design-c .experience-row h3 { font-size: 15px; }
+.design-c .experience-row div > p { font-size: 13px; }
+.design-c .cv-note, .design-c .projects-note { font-size: 13px; }
+.design-c .projects-intro h1 { font-size: 46px; }
+.design-c .project-list { grid-template-columns: 1fr 1fr; gap: 34px 40px; }
+.design-c .project-row { display: block; }
+.design-c .project-video { margin-bottom: 19px; width: 100%; border-radius: 4px; }
+.design-c .project-video img { aspect-ratio: 16 / 10; object-fit: contain; background: #eeeee5; }
+.design-c .project-body h2 { font: 400 24px/1.35 Georgia, "Times New Roman", serif; letter-spacing: -.5px; }
+.design-c .project-body > p:not(.project-context) { font-size: 13px; }
+.design-c .project-context { font-size: 11.5px; }
+.design-c .site-footer { font-size: 11px; }
+
+@media (max-width: 1000px) {
+  .sidebar-layout { width: calc(100% - 64px); grid-template-columns: 190px minmax(0, 1fr); gap: 42px; padding-top: 45px; }
+  .identity h1, .identity .identity-name { font-size: 26px; }
+  .design-b .publication { grid-template-columns: 126px minmax(0, 1fr); gap: 20px; }
+  .design-b .project-row { grid-template-columns: 155px minmax(0, 1fr); gap: 20px; }
+  .design-c .profile-overview { grid-template-columns: minmax(0, 1fr) 165px; gap: 44px; }
+  .design-c .portrait { width: 165px; height: 165px; }
+}
+@media (max-width: 760px) {
+  .sidebar-layout { display: block; width: calc(100% - 40px); padding-top: 28px; }
+  .identity { position: relative; top: auto; min-height: 140px; border-bottom: 1px solid var(--rule); padding-bottom: 22px; margin-bottom: 28px; }
+  .identity .portrait { position: absolute; right: 0; top: 0; width: 84px; height: 84px; border-radius: 13px; margin: 0; }
+  .identity h1, .identity .identity-name { padding-right: 95px; font-size: 28px; }
+  .identity nav { flex-direction: row; flex-wrap: wrap; gap: 7px 22px; margin-top: 16px; padding-right: 90px; }
+  .identity .profile-contact { display: flex; flex-wrap: wrap; gap: 5px 18px; margin-top: 15px; }
+  .design-b .about > h2 { font-size: 23px; margin-bottom: 16px; }
+  .design-b .publication { grid-template-columns: 154px minmax(0, 1fr); }
+  .design-c .shell { width: calc(100% - 40px); }
+  .design-c h1 { font-size: 47px; }
+  .design-c .profile-overview { grid-template-columns: minmax(0, 1fr) 130px; gap: 28px; }
+  .design-c .portrait { width: 130px; height: 130px; padding: 5px; }
+  .design-c .publication-list, .design-c .project-list, .design-c .demo-list { gap: 30px 25px; }
+}
+@media (max-width: 540px) {
+  body[class^="design-"] { padding-bottom: 58px; }
+  .preview-toolbar { padding-inline: 12px; gap: 12px; justify-content: space-between; font-size: 11px; }
+  .preview-toolbar .style-name { display: none; }
+  .preview-toolbar .preview-links { gap: 2px; }
+  .preview-toolbar .compare-link { white-space: nowrap; }
+  .design-a .shell { width: calc(100% - 40px); }
+  .design-a .nav-shell { min-height: 76px; }
+  .design-a .about { padding-top: 28px; }
+  .design-a .profile-overview { display: block; }
+  .design-a h1 { font-size: 29px; padding-right: 77px; letter-spacing: -1.2px; }
+  .design-a .portrait { position: absolute; right: 0; top: 0; width: 66px; height: 66px; margin: 0; }
+  .design-a .profile-copy .role { font-size: 13px; margin-bottom: 22px; }
+  .design-a .publication, .design-a .experience-row { display: block; }
+  .design-a .publication-image { width: 220px; }
+  .design-a .publication { padding-block: 23px; }
+  .design-a .project-row { display: block; }
+  .identity nav { gap: 3px 16px; padding-right: 0; margin-top: 23px; }
+  .identity nav a { font-size: 12.5px; }
+  .identity .portrait { width: 70px; height: 70px; }
+  .identity h1, .identity .identity-name { font-size: 26px; padding-right: 81px; }
+  .identity .profile-contact { font-size: 12px; gap: 5px 14px; }
+  .design-b .about > p { font-size: 14px; }
+  .design-b .publication, .design-b .project-row { display: block; }
+  .design-b .publication-image { width: 220px; }
+  .design-b .project-video { width: min(100%, 320px); }
+  .design-b .projects-intro h1 { padding-right: 0; }
+  .design-c .nav-shell { min-height: 76px; }
+  .design-c .wordmark { font-size: 19px; }
+  .design-c .about { padding-block: 31px; }
+  .design-c .profile-overview { display: block; }
+  .design-c h1 { font-size: 38px; letter-spacing: -1.6px; padding-right: 78px; }
+  .design-c .portrait { position: absolute; right: 0; top: 0; width: 70px; height: 78px; padding: 2px; margin: 0; }
+  .design-c .profile-copy .role { margin-top: 7px; margin-bottom: 25px; }
+  .design-c .profile-copy > p:not(.role):not(.education-note) { font-size: 14px; }
+  .design-c .interests dl { grid-template-columns: 1fr; gap: 18px; }
+  .design-c .interests { margin-top: 24px; }
+  .design-c .section > h2 { font-size: 29px; }
+  .design-c .publication-list, .design-c .demo-list, .design-c .project-list { grid-template-columns: 1fr; }
+  .design-c .publication { gap: 10px; padding-bottom: 25px; }
+  .design-c .publication-media { height: auto; margin-bottom: 0; }
+  .design-c .publication-image { width: 100%; height: auto; max-height: 180px; }
+  .design-c .publication-year { display: none; }
+  .design-c .publication-media:has(.publication-year) { display: none; }
+  .design-c .experience-row { display: block; }
+  .design-c .projects-intro h1 { font-size: 36px; padding-right: 0; }
+  .design-c .project-video { width: 100%; }
+}
+@media print {
+  .preview-toolbar { display: none; }
+  .identity { position: static; }
+  body[class^="design-"] { padding-bottom: 0; }
+}

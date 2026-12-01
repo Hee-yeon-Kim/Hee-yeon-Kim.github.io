@@ -1,0 +1,120 @@
+{
+  "title": "Other Projects",
+  "intro": "",
+  "description": "",
+  "projects": [
+    {
+      "id": "hand-gesture-retargeting",
+      "title": "Hand-Gesture Communication for Remote Collaboration",
+      "year": "2021",
+      "context": "KAIST research internship",
+      "category": "research-internship",
+      "description": "A prototype for communicating hand gestures in remote collaboration, with virtual hands demonstrating actions such as twisting, pushing, and pulling.",
+      "project_url": "projects/hand-gesture-communication.html",
+      "detail": {
+        "summary": "This project explored how a remote expert's hand gestures can be represented in a virtual environment to demonstrate actions on knobs, buttons, and handles.",
+        "hero": [
+          {"image": "gesture-evaluation.jpg", "width": 1139, "height": 596, "alt": "First-person virtual evaluation interface showing a control panel, a virtual hand, and a questionnaire.", "caption": "A first-person virtual scene for viewing gesture demonstrations and answering questions about them."}
+        ],
+        "sections": [
+          {"title": "Gestures that fit the target", "paragraphs": ["Virtual hand poses were adapted to the size of the target object. The prototype included twisting, pushing, and pulling motions, with the hand configuration adjusted to the control being demonstrated."], "figures": [{"image": "gesture-retargeting.jpg", "width": 600, "height": 303, "alt": "Virtual hands displaying different poses around cylindrical objects of different sizes.", "caption": "Examples of hand poses generated for different target sizes."}]},
+          {"title": "Evaluation design", "paragraphs": ["The research report outlines an evaluation using both individual gestures and sequences of gestures in first-person virtual scenes.", "The questionnaires ask whether the action and its target are easy to identify, how natural the motion looks, and how easy it is to follow. This puts the focus on how people understand a gesture demonstration."]}
+        ],
+        "document": {"url": "assets/documents/hand-gesture-research-report.pdf", "label": "Original research report", "language": "Korean and English", "pages": 11}
+      }
+    },
+    {
+      "id": "mentis",
+      "title": "AR Therapy with ECG Biofeedback",
+      "year": "2020",
+      "context": "POSTECH research internship",
+      "category": "research-internship",
+      "description": "A mobile application combining ECG-based biofeedback with AR-guided breathing to support stress management.",
+      "project_url": "projects/ecg-ar-biofeedback.html",
+      "detail": {
+        "summary": "I developed a mobile application combining ECG-based biofeedback with AR-guided breathing for stress management.",
+        "hero": [
+          {"image": "biofeedback-state.jpg", "width": 432, "height": 754, "alt": "Mobile screen showing stress-related feedback and physiological measurements over time.", "caption": "Review physiological feedback."},
+          {"image": "breathing-inhale.jpg", "width": 432, "height": 960, "alt": "An AR character in a room with an on-screen cue for a breathing exercise.", "caption": "Follow the AR breathing guide."}
+        ],
+        "sections": [
+          {"title": "Making physiological feedback visible", "paragraphs": ["The app lets users review heart rate, skin temperature, and the system's stress-related feedback over time, alongside self-reports.", "Notifications prompt users to check their state and can suggest a breathing session."]},
+          {"title": "An embodied breathing guide", "paragraphs": ["An AR character is placed in the user's surroundings. Its changing form and the on-screen cues indicate the phases of a paced-breathing exercise."], "figures": [
+            {"image": "breathing-start.jpg", "width": 432, "height": 960, "alt": "AR breathing guide showing an exhalation cue above a virtual character.", "caption": "Breathing cue."},
+            {"image": "breathing-inhale.jpg", "width": 432, "height": 960, "alt": "The virtual character changes shape during the inhalation phase.", "caption": "Inhalation phase."},
+            {"image": "breathing-exhale.jpg", "width": 432, "height": 960, "alt": "The virtual character changes shape during the exhalation phase.", "caption": "Exhalation phase."}
+          ]}
+        ],
+        "document": {"url": "assets/documents/ecg-ar-biofeedback-manual.pdf", "label": "Original application manual", "language": "Korean", "pages": 11}
+      }
+    },
+    {
+      "id": "public-speaking",
+      "title": "VR Public Speaking with Biofeedback",
+      "year": "2021",
+      "context": "Design project",
+      "description": "A mobile VR exposure-training app for public-speaking anxiety, with real-time biofeedback based on wearable sensor data.",
+      "tags": [
+        "Virtual reality",
+        "Biofeedback",
+        "Interaction design"
+      ],
+      "image": "project-public-speaking.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Video preview of a VR public-speaking prototype with wearable biofeedback.",
+      "video_url": "https://www.youtube.com/watch?v=8vgM5eweA28"
+    },
+    {
+      "id": "lookaround",
+      "title": "AR Campus Guide and Feedback",
+      "year": "2021",
+      "context": "Campus AR project",
+      "description": "An AR campus guide that displays facility information and supports location-based comments and suggestions.",
+      "tags": [
+        "Augmented reality",
+        "Campus navigation",
+        "Location-based interaction"
+      ],
+      "image": "project-lookaround.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Video preview of an AR campus navigation and feedback platform.",
+      "video_url": "https://www.youtube.com/watch?v=Om4F0l3e858"
+    },
+    {
+      "id": "gait-guidance",
+      "title": "AR Guidance for Walking Practice",
+      "year": "2020",
+      "context": "Design project",
+      "description": "An AR prototype for self-guided gait rehabilitation, using a virtual body, paths, and footprints to provide visual feedback during walking.",
+      "tags": [
+        "Augmented reality",
+        "Embodied feedback",
+        "Movement"
+      ],
+      "image": "project-gait.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Video preview of an AR application using virtual footprints and body cues for walking practice.",
+      "video_url": "https://www.youtube.com/watch?v=cnxlLALZ1GE"
+    },
+    {
+      "id": "weather",
+      "title": "AR Weather Visualization",
+      "year": "2020",
+      "context": "Computer graphics course project",
+      "description": "An AR application that presents weather information through three-dimensional visualizations.",
+      "tags": [
+        "Augmented reality",
+        "Visualization",
+        "Unity"
+      ],
+      "image": "project-weather.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Video preview of weather information represented as an augmented reality scene.",
+      "video_url": "https://www.youtube.com/watch?v=uEwpzHVTdWc"
+    }
+  ]
+}

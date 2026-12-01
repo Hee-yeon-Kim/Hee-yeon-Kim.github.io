@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-01",
+  "intro": "I am an HCI researcher working on spatial and multimodal interfaces. I study how people perceive and interact with digital systems across physical and virtual environments.",
+  "research_focus": "My recent work has focused on touch interactions between people and embodied agents in virtual and mixed reality. Building on this work, I am particularly interested in designing the communicative behavior of embodied AI agents to suit their social roles and interaction contexts.",
+  "education_note": "I received my M.S. (2024) and B.S. (2022) in Convergence IT Engineering from POSTECH. During my master’s studies, I was advised by Seungmoon Choi and conducted research on haptic perception and multimodal interfaces for virtual reality.",
+  "interest_keywords": [
+    "Embodied AI Agents",
+    "Multimodal Interfaces",
+    "Haptics",
+    "Extended Reality (XR)"
+  ],
+  "publications": [
+    {
+      "id": "social-touch",
+      "year": "2027",
+      "image": "mr-social-touch-final.png",
+      "width": 2805,
+      "height": 1385,
+      "alt": "Concept illustration of Assistant and Friend agents using visual touch synchronized with wearable vibration in mixed reality.",
+      "venue": "Under review at CHI 2027",
+      "title": "When Embodied AI Agents Touch You: Designing Intent-Mapped Social Touch in Mixed Reality",
+      "authors": "Heeyeon Kim and Chaeyong Park.",
+      "description": "Designed intent-mapped social touch for embodied AI agents, linking communicative intent with touch gestures, body sites, and vibrotactile patterns. Separate mixed-reality studies with Assistant and Friend agents examined the role of touch in communication and social experience, and how its appropriateness varies with interaction context.",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://drive.google.com/file/d/13jRyQDuA7wGNqB8Z78MW5SjodUsGEWuB/view"
+        }
+      ]
+    },
+    {
+      "id": "acta2026",
+      "image": "acta2026.jpg",
+      "width": 2213,
+      "height": 857,
+      "alt": "Graphical abstract showing combinatorial additive manufacturing of alloys and an interpretable machine-learning phase-boundary model.",
+      "category": "collaboration",
+      "year": "2026",
+      "venue": "Acta Materialia · 2026 · In press",
+      "title": "Interpretable machine learning-guided metastability engineering of FeCoCrNiMo alloys enabled by combinatorial additive manufacturing",
+      "authors": "Jae Heung Lee, Heeyeon Kim, and Hyoung Seop Kim.",
+      "description": "Advised on machine-learning methods for alloy design.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.actamat.2026.122985"
+        }
+      ]
+    },
+    {
+      "id": "ismar2024",
+      "year": "2024",
+      "image": "ismar2024.webp",
+      "width": 1038,
+      "height": 498,
+      "alt": "VR experiment using a multimodal haptic glove and a physical proxy to convey the social intent of touch.",
+      "venue": "IEEE ISMAR · 2024",
+      "title": "Expressing the Social Intent of Touch Initiator in Virtual Reality Using Multimodal Haptics",
+      "authors": "Heeyeon Kim and Seungmoon Choi.",
+      "description": "Evaluated how force, thermal, and texture feedback convey a user's social intent when touching a virtual agent.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/ISMAR62088.2024.00056"
+        },
+        {
+          "label": "Video",
+          "url": "https://youtu.be/KURagg8a6XI"
+        }
+      ]
+    },
+    {
+      "id": "whc2023",
+      "year": "2023",
+      "image": "whc2023.webp",
+      "width": 1200,
+      "height": 620,
+      "alt": "Spatial arrangements of wearable vibration actuators used to study tactile pattern recognition on the torso.",
+      "venue": "IEEE World Haptics Conference · 2023",
+      "title": "Human Recognition Performance of Simple Spatial Vibrotactile Patterns on the Torso",
+      "authors": "Junwoo Kim*, Heeyeon Kim*, Chaeyong Park, and Seungmoon Choi.",
+      "author_note": "* Equal contribution.",
+      "description": "Measured how accurately people recognize spatial vibrotactile patterns on the torso.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/WHC56415.2023.10224430"
+        }
+      ]
+    },
+    {
+      "id": "spatial-masking",
+      "image": "spatial-masking.jpg",
+      "width": 1559,
+      "height": 511,
+      "alt": "A response screen for identifying vibrations on the back and waist, alongside a participant wearing a haptic suit.",
+      "description": "Examined how vibration intensity affects spatial masking on a haptic suit.",
+      "year": "2023",
+      "venue": "HCI Korea · 2023",
+      "title": "Spatial Masking Effect Based on the Intensity of Vibrotactile Stimuli Using a Haptic Suit",
+      "authors": "Junwoo Kim, Heeyeon Kim, Chaeyong Park, and Seungmoon Choi.",
+      "links": []
+    },
+    {
+      "id": "walk-with-me",
+      "year": "2022",
+      "image": "walk-with-me.webp",
+      "width": 1200,
+      "height": 710,
+      "alt": "An augmented reality pet accompanies a person during a walk.",
+      "venue": "HCI Korea · 2022",
+      "title": "Walk With Me: Augmented Reality Pet to Increase Physical Activity",
+      "authors": "Heeyeon Kim, Sarang Kim, and Seungmoon Choi.",
+      "description": "Developed an AR pet and a leash-shaped device that use activity tracking and visual and haptic cues to encourage walking.",
+      "links": [
+        {
+          "label": "Paper (Korean)",
+          "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11043918"
+        },
+        {
+          "label": "Video",
+          "url": "https://youtu.be/bpY-p43-rr8"
+        }
+      ]
+    }
+  ],
+  "demos": [
+    {
+      "title": "Multimodal Haptic Feedback for Effectively Expressing the Social Intent of Touch Gestures in VR",
+      "authors": "Heeyeon Kim and Seungmoon Choi.",
+      "venue": "IEEE ICRA · 2024 · Applications and Future Directions of Affective Technologies workshop",
+      "award": "Best Poster Presentation Award",
+      "links": []
+    },
+    {
+      "title": "Comfort-Inducing Haptic Rendering for Relaxation in Virtual Reality",
+      "authors": "Heeyeon Kim, Jaehyeok Ahn, Heeji Sohn, Jiwan Lee, and Seungmoon Choi.",
+      "venue": "HCI Korea · 2024 · Demo (Creative Award program)",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/aJrs-OLW9mA"
+        }
+      ]
+    },
+    {
+      "title": "VR Pet Therapy with a Multimodal Interface",
+      "authors": "Heeyeon Kim and Seungmoon Choi.",
+      "venue": "Korea Haptics Conference · 2023 · Demo",
+      "links": []
+    },
+    {
+      "title": "Wearable Haptic Device for Tactile-based Cue Delivery",
+      "authors": "Jeongwoo Kim, Jungeun Lee, Chaeyong Park, Heeyeon Kim, and Seungmoon Choi.",
+      "venue": "Korea Haptics Conference · 2023 · Demo",
+      "links": []
+    }
+  ]
+}
