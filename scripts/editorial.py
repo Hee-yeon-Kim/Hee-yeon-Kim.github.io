@@ -1,6 +1,5 @@
 """Render the research website and project pages."""
 from html import escape
-import json
 
 
 def e(value):
@@ -10,13 +9,6 @@ def e(value):
 def render_page(profile, site, archive, page_head, projects_page=False, project_detail=None):
     name = profile['name']
     start = 'index.html' if projects_page else ''
-    analytics_token = site.get('analytics', {}).get('cloudflare_token')
-    analytics = (
-        '<!-- Cloudflare Web Analytics -->'
-        '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" '
-        f'data-cf-beacon="{e(json.dumps({"token": analytics_token}))}"></script>'
-        '<!-- End Cloudflare Web Analytics -->'
-    ) if analytics_token else ''
 
     def authors(value):
         return e(value).replace(e(name), '<strong>' + e(name) + '</strong>')
@@ -259,6 +251,5 @@ def render_page(profile, site, archive, page_head, projects_page=False, project_
     <div><p class="eyebrow">Contact</p><a class="email-address" href="mailto:{e(profile['email'])}">{e(profile['email'])}</a><p class="phone"><a href="tel:{e(profile['phone_uri'])}">{e(profile['phone'])}</a></p></div>
     <div class="footer-right">{contact_links(include_scholar=True)}<a class="back-top" href="#top">Back to top</a></div>
   </footer>
-  {analytics}
 </body>
 </html>'''

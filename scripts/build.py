@@ -2,6 +2,7 @@
 from pathlib import Path
 from html import escape
 from hashlib import sha256
+from urllib.parse import urlsplit
 import json
 import re
 
@@ -104,6 +105,12 @@ def head(title, description, path='', image='portrait.jpg', structured=None):
     if structured:
         safe_json = json.dumps(structured, ensure_ascii=False).replace('</', '<\\/')
         data = f'<script type="application/ld+json">{safe_json}</script>'
+    analytics_token = site.get('analytics', {}).get('cloudflare_token')
+    analytics = (
+        f'<script src="assets/js/analytics.js?v={asset_version("assets/js/analytics.js")}" '
+        f'data-analytics-token="{e(analytics_token)}" '
+        f'data-analytics-host="{e(urlsplit(profile["website"]).hostname)}" defer></script>'
+    ) if analytics_token else ''
     return f'''<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -126,6 +133,7 @@ def head(title, description, path='', image='portrait.jpg', structured=None):
   <link rel="icon" href="assets/favicon-burgundy.svg?v={asset_version('assets/favicon-burgundy.svg')}" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/site.css?v={asset_version('assets/css/site.css')}">
   {data}
+  {analytics}
 </head>'''
 
 

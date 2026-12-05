@@ -71,3 +71,7 @@
 @media(max-width:650px){.graduate-projects{padding-bottom:32px}.graduate-project{grid-template-columns:1fr;gap:10px;padding-block:24px}.graduate-project h3,.research-project h4{font-size:28px}.graduate-project-media{margin-top:18px}.undergraduate-projects{padding-top:28px}.project-copy h4{font-size:32px}.detail-video{margin-top:32px;padding-top:24px}.detail-video h2{font-size:28px}}
 @media(max-width:900px){.industry-project{grid-template-columns:145px minmax(0,1fr);gap:28px}.industry-project h3{font-size:28px}}
 @media(max-width:650px){.industry-projects{padding-block:28px 32px}.industry-project{grid-template-columns:1fr;gap:10px;padding-top:22px}}
+
+.analytics-preference{position:fixed;inset:auto 16px 16px;z-index:20;max-width:620px;margin-inline:auto;padding:16px;display:flex;align-items:flex-start;gap:16px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);box-shadow:0 4px 24px #0002;font-size:14px;line-height:1.6}
+.analytics-preference p{flex:1;min-width:0}
+.analytics-preference button{flex:none;border:1px solid var(--rule);border-radius:4px;padding:6px 10px;background:var(--paper);color:var(--accent);font:inherit;cursor:pointer}
