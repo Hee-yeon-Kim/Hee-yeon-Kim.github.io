@@ -1,8 +1,51 @@
 {
-  "title": "Other Projects",
+  "title": "Projects",
   "intro": "",
-  "description": "",
+  "description": "Projects from Heeyeon Kim’s master’s and undergraduate studies in XR, haptics, remote collaboration, and biofeedback.",
   "projects": [
+    {
+      "id": "xr-shared-autonomy",
+      "title": "Development of Human-Robot Real-Time Remote Control and Collaboration Technology Based on Shared Autonomy in XR Environment",
+      "year": "Nov 2022 – Aug 2024",
+      "context": "POSTECH Interaction Lab",
+      "category": "graduate-research",
+      "funding": "Pioneer Program, National Research Foundation of Korea (NRF)",
+      "image": "haptic-cues.webp",
+      "image_full": "haptic-cues-original.png",
+      "width": 1200,
+      "height": 475,
+      "alt": "Three wearable haptic bands laid out on a table and worn around the forearm to deliver tactile cues.",
+      "image_caption": "Wearable Haptic Device for Tactile-based Cue Delivery",
+      "image_venue": "Korea Haptics Conference · 2023 · Demo"
+    },
+    {
+      "id": "hmhs",
+      "title": "HMHS: Happy Multiverse Hospital Society",
+      "year": "Apr – Dec 2023",
+      "context": "POSTECH Interaction Lab",
+      "category": "graduate-research",
+      "funding": "Industrial Technology Alchemist Project, Korea Evaluation Institute of Industrial Technology (KEIT)",
+      "description": "Haptic rendering for relaxation in virtual reality, demonstrated at HCI Korea 2024.",
+      "project_url": "projects/hmhs.html",
+      "image": "comfort-en.png",
+      "width": 1950,
+      "height": 807,
+      "alt": "Three VR relaxation scenarios featuring a haptic glove, a haptic chair, and a haptic doll.",
+      "share_image": "comfort-en.png",
+      "detail": {
+        "summary": "Exploring haptic experiences for relaxation in virtual reality as part of my master’s research at POSTECH.",
+        "hero": [],
+        "sections": [],
+        "video": {
+          "title": "Comfort-Inducing Haptic Rendering for Relaxation in Virtual Reality",
+          "youtube_id": "aJrs-OLW9mA",
+          "url": "https://youtu.be/aJrs-OLW9mA",
+          "authors": "Heeyeon Kim, Jaehyeok Ahn, Heeji Sohn, Jiwan Lee, and Seungmoon Choi.",
+          "venue": "HCI Korea · 2024 · Demo (Creative Award program)",
+          "description": "The demonstration combines virtual experiences with a haptic glove, a haptic chair, and a haptic doll."
+        }
+      }
+    },
     {
       "id": "hand-gesture-retargeting",
       "title": "Hand-Gesture Communication for Remote Collaboration",

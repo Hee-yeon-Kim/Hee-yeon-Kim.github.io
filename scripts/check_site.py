@@ -55,8 +55,13 @@ for paper in site['publications']:
 for project in archive['projects']:
     assert project['id'] in pages['projects.html'].ids
     resource = project.get('video_url') or project.get('project_url')
-    assert resource and escape(resource,quote=True) in texts['projects.html']
-    assert project['description'].strip()
+    if resource:
+        assert escape(resource,quote=True) in texts['projects.html']
+    if project.get('category') == 'graduate-research':
+        for field in ['title', 'year', 'funding']:
+            assert escape(project[field],quote=True) in texts['projects.html']
+    else:
+        assert resource and project['description'].strip()
 assert any(a.get('href')=='projects.html' and a.get('aria-current')=='page' for a in pages['projects.html'].links)
 for filename in ['projects.html',*[p['project_url'] for p in archive['projects'] if p.get('detail')]]:
     assert 'sites.google.com' not in texts[filename], 'Legacy project link remains in '+filename

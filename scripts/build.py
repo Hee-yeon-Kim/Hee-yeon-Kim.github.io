@@ -290,7 +290,7 @@ projects_html = f'''<!doctype html>
       <p>{e(archive['intro'])}</p>
     </section>
     <section class="project-list" aria-label="Undergraduate projects">
-      {''.join(undergraduate_project(p) for p in archive['projects'] if p.get('category') != 'research-internship')}
+      {''.join(undergraduate_project(p) for p in archive['projects'] if p.get('category') not in ('research-internship', 'graduate-research'))}
     </section>
     <p class="archive-return"><a href="index.html#publication">Back to publications</a></p>
   </main>
@@ -350,7 +350,7 @@ def sidebar_page(projects_page=False):
 def selected_page(projects_page=False):
     from editorial import render_page
     if projects_page:
-        page_head = head('Other Projects — Heeyeon Kim', 'Earlier projects in XR, embodied interaction, and biofeedback by Heeyeon Kim, with video demonstrations and project details.', 'projects.html', 'project-public-speaking.webp')
+        page_head = head('Projects — Heeyeon Kim', archive['description'], 'projects.html', 'comfort-en.png')
     else:
         person['image'] = profile['website'] + 'assets/media/portrait-face.jpg'
         page_head = head('Heeyeon Kim — HCI Researcher', profile['profile'], image='social-preview.png', structured=person)
@@ -369,7 +369,7 @@ def selected_project_detail(item):
     from urllib.parse import urlsplit
     page_head = head(
         item['title'] + ' — Heeyeon Kim', item['detail']['summary'],
-        item['project_url'], 'projects/' + item['detail']['hero'][0]['image']
+        item['project_url'], item.get('share_image') or 'projects/' + item['detail']['hero'][0]['image']
     ).replace(
         f'assets/css/site.css?v={asset_version("assets/css/site.css")}',
         f'assets/css/editorial.css?v={asset_version("assets/css/editorial.css")}'

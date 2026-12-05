@@ -30,10 +30,37 @@
 .header-inner{justify-content:flex-end;min-height:66px}.about h1{margin-top:0}.portrait-switch .portrait-vr{transform:scale(1.35);transform-origin:48% 20%}.back-top{display:inline-block;margin-top:16px}
 @media(max-width:650px){.header-inner{min-height:64px;flex-direction:row;align-items:center;padding-block:12px;gap:0}.header-inner nav{width:auto}.about h1{grid-column:1;grid-row:1;margin:0}.about-identity{grid-column:2;grid-row:1}.about-copy{grid-row:2;padding-top:8px}.interest-tags{grid-row:3}}
 
-.project-section-title{font:400 31px/1.2 Newsreader,Georgia,serif;letter-spacing:-.025em;margin-bottom:26px}.research-project-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.research-project{border-top:1px solid var(--rule);padding-top:22px}.research-project h3{font:400 29px/1.2 Newsreader,Georgia,serif;letter-spacing:-.025em}.research-project .description{font-size:16px}.research-projects{padding-bottom:42px}.design-projects{padding-top:28px;border-top:1px solid var(--rule)}
+.project-section-title{font:400 31px/1.2 Newsreader,Georgia,serif;letter-spacing:-.025em;margin-bottom:26px}.research-project-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.research-project{border-top:1px solid var(--rule);padding-top:22px}.research-project h4{font:400 29px/1.2 Newsreader,Georgia,serif;letter-spacing:-.025em;margin:0}.research-project .description{font-size:16px}.research-projects{padding-bottom:42px}.design-projects{padding-top:28px;border-top:1px solid var(--rule)}
 @media(max-width:650px){.research-project-grid{grid-template-columns:1fr;gap:28px}.research-project h3{font-size:28px}.project-section-title{font-size:29px}.research-projects{padding-bottom:32px}}
 
 /* Local project pages share the same typography and restrained visual hierarchy. */
 .project-copy h3{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:32px;letter-spacing:-.025em;line-height:1.2}nav a[aria-current="true"]{text-decoration:underline}.project-detail{padding-block:38px 42px}.detail-header{max-width:940px}.detail-back{display:inline-block;font-size:14px;color:var(--accent);border-bottom:1px solid #cbb2b9;padding-bottom:2px;margin-bottom:28px}.detail-header>.venue{margin-bottom:15px}.detail-header h1{font:400 clamp(42px,4.9vw,64px)/1.08 Newsreader,Georgia,serif;letter-spacing:-.04em;margin-bottom:24px}.detail-summary{font-size:19px;line-height:1.8;max-width:850px;color:#424946}.detail-gallery{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:24px;margin:36px 0 44px;background:#f4f5f5;padding:30px}.detail-figure{margin:0;min-width:0}.figure-image{display:flex;align-items:center;justify-content:center;min-width:0}.detail-figure img{width:auto;max-width:100%;max-height:560px;object-fit:contain}.detail-figure figcaption{font-size:14px;line-height:1.65;color:var(--muted);margin-top:16px;max-width:850px;margin-inline:auto;text-align:center}.phone-gallery{max-width:900px;margin-inline:auto;padding:30px 38px}.phone-gallery .figure-image{height:460px}.phone-gallery img{max-height:460px}.detail-section{margin-top:46px}.detail-copy{max-width:820px;margin-inline:auto}.detail-copy h2{font:400 34px/1.2 Newsreader,Georgia,serif;letter-spacing:-.025em;margin-bottom:18px}.detail-copy p{font-size:17px;line-height:1.85;color:#505854}.detail-copy p+p{margin-top:16px}.detail-return{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:14px;color:var(--accent);margin-top:24px}.detail-return a{text-decoration:underline}
 @media(max-width:900px){.project-copy h3{font-size:29px}.detail-gallery{padding:22px;gap:20px}.phone-gallery .figure-image{height:380px}.phone-gallery img{max-height:380px}.detail-summary{font-size:18px}}
 @media(max-width:650px){.project-detail{padding-block:28px}.detail-back{margin-bottom:22px}.detail-header h1{font-size:42px;line-height:1.12}.detail-summary{font-size:17px}.detail-gallery{padding:16px;gap:12px;margin-block:28px}.phone-gallery .figure-image{height:280px}.phone-gallery img{max-height:280px}.detail-figure figcaption{font-size:13px;line-height:1.6;margin-top:12px}.detail-copy h2{font-size:29px}.detail-copy p{font-size:16px;line-height:1.8}.detail-section{margin-top:32px}.detail-return{margin-top:20px}.project-copy h3{font-size:32px}}
+
+/* Graduate projects lead the index; earlier work remains grouped by context. */
+.projects-intro h1{margin-top:0}
+.graduate-projects{padding-bottom:44px}
+.graduate-project{display:grid;grid-template-columns:170px minmax(0,1fr);gap:38px;border-top:1px solid var(--rule);padding-block:28px}
+.graduate-project:last-child{padding-bottom:0}
+.graduate-project .dates{font-size:14px}
+.graduate-project h3{font:400 30px/1.3 Newsreader,Georgia,serif;letter-spacing:-.02em;max-width:900px}
+.graduate-project .venue{font-size:14px}
+.project-funding{font-size:14px;line-height:1.7;color:var(--muted);margin-top:14px}
+.project-funding span{color:var(--ink);font-weight:500}
+.graduate-project-media{display:block;max-width:640px;margin-top:22px}
+.graduate-project-media img{width:100%;height:auto}
+.graduate-project-figure{margin:0;max-width:640px}
+.graduate-project-figure figcaption{margin-top:12px;font-size:14px;line-height:1.6}
+.project-output-title{display:block;font-weight:500;color:var(--ink)}
+.project-output-venue{display:block;margin-top:4px;color:var(--muted)}
+.undergraduate-projects{border-top:1px solid var(--rule);padding-top:34px}
+.project-subsection-title{font-size:17px;font-weight:500;line-height:1.5;color:var(--muted);margin-bottom:22px}
+.project-copy h4{font:400 32px/1.2 Newsreader,Georgia,serif;letter-spacing:-.025em;margin:0}
+.detail-video{max-width:960px;margin:42px auto 32px;border-top:1px solid var(--rule);padding-top:30px}
+.detail-video h2{font:400 32px/1.25 Newsreader,Georgia,serif;letter-spacing:-.02em;margin-bottom:16px}
+.detail-video .venue{font-size:14px}
+.video-frame{margin-top:24px;width:100%;aspect-ratio:16/9;min-height:200px;background:#111}
+.video-frame iframe{display:block;width:100%;height:100%;border:0;min-height:200px}
+@media(max-width:900px){.graduate-project{grid-template-columns:145px minmax(0,1fr);gap:28px}.graduate-project h3{font-size:28px}.project-copy h4{font-size:29px}}
+@media(max-width:650px){.graduate-projects{padding-bottom:32px}.graduate-project{grid-template-columns:1fr;gap:10px;padding-block:24px}.graduate-project h3,.research-project h4{font-size:28px}.graduate-project-media{margin-top:18px}.undergraduate-projects{padding-top:28px}.project-copy h4{font-size:32px}.detail-video{margin-top:32px;padding-top:24px}.detail-video h2{font-size:28px}}
