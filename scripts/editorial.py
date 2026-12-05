@@ -41,7 +41,9 @@ def render_page(profile, site, archive, page_head, projects_page=False, project_
     def about():
         current = profile['experience'][0]
         company = current.get('institution_prose', current.get('institution_full', current['institution']))
-        employment = f"Alongside my research, I work as an {current['role']} at {company}."
+        employment = f"Alongside my research, I work as an {current['role']} at {company}"
+        employment += (', ' + site['employment_focus']) if site.get('employment_focus') else ''
+        employment += '.'
         intro = e(site['intro']).replace('spatial and multimodal interfaces', '<strong>spatial and multimodal interfaces</strong>')
         focus = e(site['research_focus']).replace('embodied AI agents', '<strong>embodied AI agents</strong>')
         keywords = ''.join(f'<li>{e(keyword)}</li>' for keyword in site['interest_keywords'])
@@ -108,19 +110,20 @@ def render_page(profile, site, archive, page_head, projects_page=False, project_
         rows = []
         for item in profile['experience']:
             role = item['role']
-            description = ' '.join(item['bullets'])
+            paragraphs = item.get('website_bullets', [' '.join(item['bullets'])])
             if item.get('advisor'):
                 role += ' | Advisor: ' + item['advisor']
                 # Preserve shared CV wording while moving the website's advisor into metadata.
-                description = description.removesuffix(' Advised by ' + item['advisor'] + '.')
+                paragraphs = [p.removesuffix(' Advised by ' + item['advisor'] + '.') for p in paragraphs]
+            description = ''.join(f'<p class="description">{e(p)}</p>' for p in paragraphs)
             rows.append(f'''<article class="experience-row">
   <p class="dates">{e(item['dates'])}</p>
-  <div><h3>{e(item.get('institution_full', item['institution']))}</h3><p class="role">{e(role)}</p><p class="description">{e(description)}</p></div>
+  <div><h3>{e(item.get('institution_full', item['institution']))}</h3><p class="role">{e(role)}</p>{description}{resources(item.get('website_links', []))}</div>
 </article>''')
         rows = ''.join(rows)
         return f'''<section class="indexed-section experience shell" id="experience" aria-labelledby="experience-title">
   <div class="section-label"><h2 id="experience-title">Experience</h2></div>
-  <div class="section-content">{rows}<p class="cv-note">Education, internships, awards, and scholarships: <a href="Heeyeon_Kim_CV.pdf" target="_blank" rel="noopener noreferrer">CV <span class="file-type">PDF</span></a></p><p class="projects-note" id="project">Projects from my master’s and undergraduate studies: <a href="projects.html">Projects</a>.</p></div>
+  <div class="section-content">{rows}<p class="cv-note">Education, internships, awards, and scholarships: <a href="Heeyeon_Kim_CV.pdf" target="_blank" rel="noopener noreferrer">CV <span class="file-type">PDF</span></a></p><p class="projects-note" id="project">Academic and industry projects: <a href="projects.html">Projects</a>.</p></div>
 </section>'''
 
     def graduate_project(item):
@@ -149,9 +152,20 @@ def render_page(profile, site, archive, page_head, projects_page=False, project_
         rows = []
         research_rows = []
         graduate_rows = []
+        industry_rows = []
         for item in archive['projects']:
             if item.get('category') == 'graduate-research':
                 graduate_rows.append(graduate_project(item))
+                continue
+            if item.get('category') == 'industry-rd':
+                paragraphs = [item['description'], *item.get('paragraphs', [])]
+                industry_rows.append(f'''<article class="industry-project" id="{e(item['id'])}">
+  <p class="dates">{e(item['year'])}</p>
+  <div><p class="venue">{e(item['context'])}</p><h3>{e(item['title'])}</h3>
+    {''.join(f'<p class="description">{e(p)}</p>' for p in paragraphs)}
+    {resources(item.get('links', []))}
+  </div>
+</article>''')
                 continue
             if item.get('category') == 'research-internship':
                 research_rows.append(f'''<article class="research-project" id="{e(item['id'])}">
@@ -167,10 +181,12 @@ def render_page(profile, site, archive, page_head, projects_page=False, project_
   <div class="project-copy"><p class="venue">{e(item['year'])} · {e(item['context'])}</p><h4>{e(item['title'])}</h4><p class="description">{e(item['description'])}</p>{resources([{'label': 'Video', 'url': item['video_url']}])}</div>
 </article>''')
         graduate_section = f'''<section class="graduate-projects shell" aria-labelledby="graduate-projects-title"><h2 id="graduate-projects-title" class="project-section-title">Master’s Projects</h2>{''.join(graduate_rows)}</section>''' if graduate_rows else ''
+        industry_section = f'''<section class="industry-projects shell" aria-labelledby="industry-projects-title"><h2 id="industry-projects-title" class="project-section-title">Industry R&amp;D</h2>{''.join(industry_rows)}</section>''' if industry_rows else ''
         research_section = f'''<section class="research-projects" aria-labelledby="research-projects-title"><h3 id="research-projects-title" class="project-subsection-title">Research internships</h3><div class="research-project-grid">{''.join(research_rows)}</div></section>''' if research_rows else ''
         intro = f'<p>{e(archive["intro"])}</p>' if archive.get('intro') else ''
         return f'''<section class="projects-intro shell" id="top"><h1>{e(archive['title'])}<span class="name-period" aria-hidden="true">.</span></h1>{intro}</section>
 {graduate_section}
+{industry_section}
 <section class="undergraduate-projects shell" aria-labelledby="undergraduate-projects-title">
   <h2 id="undergraduate-projects-title" class="project-section-title">Undergraduate projects</h2>
   {research_section}

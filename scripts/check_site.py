@@ -55,6 +55,8 @@ for paper in site['publications']:
 for project in archive['projects']:
     assert project['id'] in pages['projects.html'].ids
     resource = project.get('video_url') or project.get('project_url')
+    if not resource and project.get('links'):
+        resource = project['links'][0]['url']
     if resource:
         assert escape(resource,quote=True) in texts['projects.html']
     if project.get('category') == 'graduate-research':

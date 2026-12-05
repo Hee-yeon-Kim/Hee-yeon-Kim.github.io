@@ -11,7 +11,9 @@ site = json.loads((ROOT / 'data/site.json').read_text(encoding='utf-8'))
 archive = json.loads((ROOT / 'data/other_projects.json').read_text(encoding='utf-8'))
 current_position = profile['experience'][0]
 company_name = current_position.get('institution_full', current_position['institution'])
-employment_note = f"Alongside my research, I work as an {current_position['role']} at {company_name}."
+employment_note = f"Alongside my research, I work as an {current_position['role']} at {company_name}"
+employment_note += (', ' + site['employment_focus']) if site.get('employment_focus') else ''
+employment_note += '.'
 
 
 def e(value):
@@ -290,7 +292,7 @@ projects_html = f'''<!doctype html>
       <p>{e(archive['intro'])}</p>
     </section>
     <section class="project-list" aria-label="Undergraduate projects">
-      {''.join(undergraduate_project(p) for p in archive['projects'] if p.get('category') not in ('research-internship', 'graduate-research'))}
+      {''.join(undergraduate_project(p) for p in archive['projects'] if p.get('category') not in ('research-internship', 'graduate-research', 'industry-rd'))}
     </section>
     <p class="archive-return"><a href="index.html#publication">Back to publications</a></p>
   </main>

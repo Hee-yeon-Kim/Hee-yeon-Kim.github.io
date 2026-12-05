@@ -1,7 +1,7 @@
 {
   "title": "Projects",
   "intro": "",
-  "description": "Projects from Heeyeon Kim’s master’s and undergraduate studies in XR, haptics, remote collaboration, and biofeedback.",
+  "description": "Heeyeon Kim’s academic projects in XR, haptics, and embodied interaction, alongside industry R&D on personal AI agents.",
   "projects": [
     {
       "id": "xr-shared-autonomy",
@@ -45,6 +45,24 @@
           "description": "The demonstration combines virtual experiences with a haptic glove, a haptic chair, and a haptic doll."
         }
       }
+    },
+    {
+      "id": "personal-ai-agent",
+      "title": "Autonomous Personal AI Agent Development",
+      "year": "2026 – Present",
+      "context": "KT (Korea Telecom), R&D Center",
+      "category": "industry-rd",
+      "description": "Contribute to the commercial development of an autonomous personal AI agent platform through system design, technical evaluation, and cloud-based testing.",
+      "paragraphs": [
+        "Implement policy-based controls for autonomous AI agents running in sandboxes on users’ computers, governing network access and terminal command execution. Integrate human-in-the-loop approval where required, with support for resuming tasks after approval.",
+        "Contributed to KT’s successful proposal for AI for All, a government-led initiative to expand public access to AI services in Korea."
+      ],
+      "links": [
+        {
+          "label": "KT’s AI for All project (English)",
+          "url": "https://en.edaily.co.kr/news/eda202608285218/"
+        }
+      ]
     },
     {
       "id": "hand-gesture-retargeting",

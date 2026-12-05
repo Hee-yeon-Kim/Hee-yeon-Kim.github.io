@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "name": "Heeyeon Kim",
   "headline": "HCI Researcher",
   "education_heading": "Pohang University of Science and Technology (POSTECH)",
@@ -36,8 +36,16 @@
       "institution_prose": "the R&D Center of KT (Korea Telecom)",
       "dates": "2025 - Present",
       "bullets": [
-        "Evaluate emerging AI technologies and develop AI agent proof-of-concept systems.",
-        "Contribute to the commercialization of a personal AI agent platform by implementing human-in-the-loop mechanisms for action authorization."
+        "Develop a personal AI agent platform for commercialization, implementing sandbox policies for network access and terminal execution with human-in-the-loop approval."
+      ],
+      "website_bullets": [
+        "Develop a personal AI agent platform for commercialization, focusing on human-in-the-loop controls for action authorization."
+      ],
+      "website_links": [
+        {
+          "label": "Industry project",
+          "url": "projects.html#personal-ai-agent"
+        }
       ]
     },
     {
